@@ -1,0 +1,18 @@
+
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Local data and databases
+data/
+*.db
+*.sqlite
+
+# Generated files
+.streamlit/secrets.toml
